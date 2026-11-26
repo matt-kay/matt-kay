@@ -1,4 +1,4 @@
-# Documentation Engineer (Ex-Solutions Architect & Software Engineer)
+# Documentation Engineer
 
 ---
 

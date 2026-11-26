@@ -1,13 +1,15 @@
-# Solutions Architect
+# Documentation Engineer (Ex-Solutions Architect & Software Engineer)
 
 ---
 
-As a Solutions Architect at Black Emerald Technologies, I design the distributed infrastructure that powers real-time IoT networks and brings scalable AI agents into production. My day-to-day revolves around architecting resilient cloud-native systems on GCP whether I’m designing high-volume device telemetry pipelines through EMQX, Pub/Sub, and Go, or structuring scalable AI workflows with Google ADK. I care deeply about designing systems that stay predictable under heavy load, keeping latency low, data intact, and APIs responsive when traffic spikes.
+Great systems only succeed when engineers can understand and build on them. I’m a Documentation Engineer with 5+ years of hands-on experience in Solutions Architecture and Software Engineering, backed by a multidisciplinary foundation in Electrical/Electronics (NCE), Computer Science (BSc), and Information Technology (MSc).
 
-At the core, I enjoy untangling the hard concurrency, networking, and scaling problems that come with distributed architectures, from modeling time-series database strategies to designing real-time WebSocket pipelines. If you're into Go, GCP, EMQX, or practical AI systems design, feel free to reach out or connect; I'm always happy to exchange ideas!
+Because I’ve worked across the stack—from embedded systems and hardware fundamentals to cloud-native architecture—I understand how technology behaves from the low-level layer all the way to the user-facing API. Over the past several years, I’ve architected and shipped real-world platforms including **ekioja.com**, **briskvtu.com**, and **glofluence.com**. Outside of client and commercial builds, I actively explore AI agent workflows and distributed backends on GCP using Go, EMQX, Pub/Sub, and Google ADK—digging into concurrency, networking, and scaling patterns through hands-on side projects.
+
+Throughout those years of building and experimenting with systems, I was always the engineer writing the architecture docs, API guides, and system runbooks. Realizing how much I love clear technical communication, I made the intentional move to dedicate my career to **Documentation Engineering**—combining real engineering experience with docs-as-code practices to create accurate, developer-first documentation.
+
+Always happy to connect and talk about Go, GCP, distributed systems, AI workflows, or developer documentation!
 
 ---
-
-🌐 **Website:** [blackemeraldtech.com](https://blackemeraldtech.com/)
 
 📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/matt-kay-vic-iot) • [X (Twitter)](https://x.com/Mattkayvic)

@@ -8,6 +8,11 @@ Because I’ve worked across the stack—from embedded systems and hardware fund
 
 Throughout those years of building and experimenting with systems, I was always the engineer writing the architecture docs, API guides, and system runbooks. Realizing how much I love clear technical communication, I made the intentional move to dedicate my career to **Documentation Engineering**—combining real engineering experience with docs-as-code practices to create accurate, developer-first documentation.
 
+### My Documentation & Interactive Stack
+* **Style & Standards:** Google Developer Documentation Style Guide & Google Technical Writing principles
+* **Docs-as-Code & Tooling:** Git, Docusaurus (static site generation), and Vale (automated prose linting)
+* **Interactive & Visual Docs:** React and Three.js for building interactive 3D visualizations and technical diagrams
+
 Always happy to connect and talk about Go, GCP, distributed systems, AI workflows, or developer documentation!
 
 ---

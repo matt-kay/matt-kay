@@ -17,4 +17,4 @@ Always happy to connect and talk about Go, GCP, distributed systems, AI workflow
 
 ---
 
-📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/matt-kay-vic-iot) • [X (Twitter)](https://x.com/Mattkayvic)
+📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/kayode-matthew-ng) • [X (Twitter)](https://x.com/Mattkayvic)
